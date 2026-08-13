@@ -1,0 +1,944 @@
+
+🌲 التشجير الكامل الشامل - برنامج Flash Crypto Sender
+📋 PART 1: شاشة التحميل (Splash Screen)
+text
+
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│              [شعار عملة ذهبية متحرك]                        │
+│                                                             │
+│           ████ CRYPTO FLASH PRO V8.2 ████                   │
+│               Premium Edition 2024                          │
+│                                                             │
+│     ┌─────────────────────────────────────────┐             │
+│     │████████████████░░░░░░░░░░░░░░░░░░│ 45%  │             │
+│     └─────────────────────────────────────────┘             │
+│                                                             │
+│     Loading blockchain modules...                           │
+│     Connecting to decentralized nodes...                    │
+│     Initializing encryption engine...                       │
+│                                                             │
+│     Copyright © 2024 CryptoFlash Technologies               │
+│     "For Professional Use Only"                             │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+استجابات شريط التحميل:
+text
+
+[0%]   Starting application...
+[5%]   Loading core modules...
+[10%]  Initializing GUI framework...
+[15%]  Loading wallet drivers...
+[20%]  Connecting to Bitcoin network...
+[25%]  Connecting to Ethereum network...
+[30%]  Connecting to Tron network...
+[35%]  Connecting to BSC network...
+[40%]  Connecting to Solana network...
+[45%]  Loading encryption libraries (AES-256)...
+[50%]  Initializing proxy tunnel...
+[55%]  Verifying SSL certificates...
+[60%]  Loading smart contract ABIs...
+[65%]  Syncing blockchain headers...
+[70%]  Loading address book...
+[75%]  Checking license status...
+[80%]  Loading user preferences...
+[85%]  Initializing transaction engine...
+[90%]  Running security checks...
+[95%]  Finalizing setup...
+[100%] Ready! Launching dashboard...
+📋 PART 2: شاشة اللغة (Language Selection)
+text
+
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│              SELECT YOUR LANGUAGE                           │
+│              اختر لغتك                                      │
+│                                                             │
+│   ┌──────────────────────────────────────────┐              │
+│   │ 🇬🇧 English                              │              │
+│   │ 🇫🇷 Français                             │              │
+│   │ 🇪🇸 Español                              │              │
+│   │ 🇩🇪 Deutsch                              │              │
+│   │ 🇷🇺 Русский                              │              │
+│   │ 🇨🇳 中文 (简体)                           │              │
+│   │ 🇨🇳 中文 (繁體)                           │              │
+│   │ 🇯🇵 日本語                                │              │
+│   │ 🇰🇷 한국어                                │              │
+│   │ 🇸🇦 العربية                              │              │
+│   │ 🇮🇷 فارسی                               │              │
+│   │ 🇹🇷 Türkçe                              │              │
+│   │ 🇮🇳 हिन्दी                               │              │
+│   │ 🇮🇳 বাংলা                                │              │
+│   │ 🇮🇳 தமிழ்                                │              │
+│   │ 🇮🇳 اردو                                 │              │
+│   │ 🇵🇹 Português                            │              │
+│   │ 🇧🇷 Português (Brasil)                   │              │
+│   │ 🇮🇹 Italiano                             │              │
+│   │ 🇳🇱 Nederlands                           │              │
+│   │ 🇵🇱 Polski                               │              │
+│   │ 🇷🇴 Română                               │              │
+│   │ 🇨🇿 Čeština                              │              │
+│   │ 🇭🇺 Magyar                               │              │
+│   │ 🇸🇪 Svenska                              │              │
+│   │ 🇳🇴 Norsk                                │              │
+│   │ 🇩🇰 Dansk                                │              │
+│   │ 🇫🇮 Suomi                                │              │
+│   │ 🇬🇷 Ελληνικά                             │              │
+│   │ 🇺🇦 Українська                           │              │
+│   │ 🇹🇭 ไทย                                  │              │
+│   │ 🇻🇳 Tiếng Việt                           │              │
+│   │ 🇮🇩 Bahasa Indonesia                     │              │
+│   │ 🇲🇾 Bahasa Melayu                        │              │
+│   │ 🇵🇭 Filipino                             │              │
+│   │ 🇪🇹 አማርኛ (Amharic)                      │              │
+│   │ 🇰🇪 Kiswahili                            │              │
+│   │ 🇳🇬 Yorùbá                               │              │
+│   │ 🇿🇦 Afrikaans                            │              │
+│   │ 🇮🇱 עברית                                │              │
+│   │ 🇬🇪 ქართული                              │              │
+│   │ 🇦🇲 Հայերեն                              │              │
+│   │ 🇦🇿 Azərbaycan                           │              │
+│   │ 🇰🇿 Қазақ                                │              │
+│   │ 🇺🇿 O'zbek                               │              │
+│   └──────────────────────────────────────────┘              │
+│                                                             │
+│              [    Apply Language    ]                        │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+📋 PART 3: شاشة اتفاقية الاستخدام (EULA)
+text
+
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│           END USER LICENSE AGREEMENT                        │
+│                                                             │
+│   ┌──────────────────────────────────────────────┐          │
+│   │                                              │ ▲        │
+│   │ IMPORTANT: READ CAREFULLY                    │ █        │
+│   │                                              │ █        │
+│   │ This software is provided for professional   │ █        │
+│   │ cryptocurrency transaction management.       │ █        │
+│   │                                              │ █        │
+│   │ By using this software, you agree to:        │ █        │
+│   │                                              │ █        │
+│   │ 1. Use the software in compliance with       │ █        │
+│   │    all applicable laws and regulations.      │ █        │
+│   │                                              │ █        │
+│   │ 2. You are solely responsible for any        │ █        │
+│   │    transactions made using this software.    │ █        │
+│   │                                              │ █        │
+│   │ 3. The developer is not liable for any       │ █        │
+│   │    financial losses or damages.              │ █        │
+│   │                                              │ █        │
+│   │ 4. You confirm you are 18 years or older.    │ █        │
+│   │                                              │ █        │
+│   │ 5. You will not reverse-engineer or          │ █        │
+│   │    modify the software.                      │ █        │
+│   │                                              │ █        │
+│   │ 6. License is non-transferable and           │ █        │
+│   │    bound to your hardware ID.                │ █        │
+│   │                                              │ █        │
+│   │ 7. Refund policy: No refunds after           │ █        │
+│   │    activation.                               │ █        │
+│   │                                              │ ▼        │
+│   └──────────────────────────────────────────────┘          │
+│                                                             │
+│   ☑ I have read and agree to the Terms                      │
+│   ☑ I confirm I am 18 years or older                        │
+│   ☑ I accept the Privacy Policy                             │
+│   ☑ I understand the risk disclaimer                        │
+│                                                             │
+│        [ Decline & Exit ]    [ Accept & Continue ]          │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+📋 PART 4: شاشة تسجيل الدخول (Login Screen)
+text
+
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│              [شعار البرنامج]                                 │
+│         CRYPTO FLASH PRO V8.2                               │
+│            Secure Login Portal                              │
+│                                                             │
+│   Username / Email:                                         │
+│   ┌──────────────────────────────────────────┐              │
+│   │ admin@cryptoflash.io                     │              │
+│   └──────────────────────────────────────────┘              │
+│                                                             │
+│   Password:                                                 │
+│   ┌──────────────────────────────────────────┐   👁         │
+│   │ ••••••••••••••                           │              │
+│   └──────────────────────────────────────────┘              │
+│                                                             │
+│   Two-Factor Authentication (2FA):                          │
+│   ┌──────────────────────────────────────────┐              │
+│   │ 385729                                   │              │
+│   └──────────────────────────────────────────┘              │
+│                                                             │
+│   ☑ Remember me on this device                              │
+│   ☑ Auto-login next time                                    │
+│                                                             │
+│              [        Login        ]                         │
+│                                                             │
+│   Forgot Password?  |  Register  |  Contact Admin           │
+│                                                             │
+│   🔒 Secured with AES-256 Encryption                        │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+استجابات تسجيل الدخول:
+text
+
+[على الضغط Login]:
+  → "Authenticating..."
+  → "Verifying credentials..."
+  → "Checking license status..."
+  → "Loading user profile..."
+  → "Login successful! Welcome back, Admin"
+
+[كلمة مرور خاطئة]:
+  → "Invalid credentials. Please try again."
+  → "Attempts remaining: 4/5"
+
+[حساب مقفل]:
+  → "Account locked. Too many failed attempts."
+  → "Contact admin to unlock: support@cryptoflash.io"
+
+[انتهاء الترخيص]:
+  → "Your license has expired."
+  → "Please renew to continue using the software."
+  → [ Renew Now ] [ Buy New License ]
+📋 PART 5: شاشة التسجيل (Registration)
+text
+
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│              CREATE YOUR ACCOUNT                            │
+│                                                             │
+│   Full Name:                                                │
+│   ┌──────────────────────────────────────────┐              │
+│   │                                          │              │
+│   └──────────────────────────────────────────┘              │
+│                                                             │
+│   Email Address:                                            │
+│   ┌──────────────────────────────────────────┐              │
+│   │                                          │              │
+│   └──────────────────────────────────────────┘              │
+│                                                             │
+│   Username:                                                 │
+│   ┌──────────────────────────────────────────┐              │
+│   │                                          │              │
+│   └──────────────────────────────────────────┘              │
+│                                                             │
+│   Password:                                                 │
+│   ┌──────────────────────────────────────────┐   👁         │
+│   │                                          │              │
+│   └──────────────────────────────────────────┘              │
+│   Strength: [████░░░░░░] Medium                             │
+│                                                             │
+│   Confirm Password:                                         │
+│   ┌──────────────────────────────────────────┐   👁         │
+│   │                                          │              │
+│   └──────────────────────────────────────────┘              │
+│                                                             │
+│   Phone Number:                                             │
+│   ┌────────┐ ┌───────────────────────────────┐              │
+│   │ +1   ▼ │ │                               │              │
+│   └────────┘ └───────────────────────────────┘              │
+│                                                             │
+│   Country:                                                  │
+│   ┌──────────────────────────────────────────┐              │
+│   │ Select Country                         ▼ │              │
+│   └──────────────────────────────────────────┘              │
+│                                                             │
+│   Telegram Username:                                        │
+│   ┌──────────────────────────────────────────┐              │
+│   │ @                                        │              │
+│   └──────────────────────────────────────────┘              │
+│                                                             │
+│   Referral Code (optional):                                 │
+│   ┌──────────────────────────────────────────┐              │
+│   │                                          │              │
+│   └──────────────────────────────────────────┘              │
+│                                                             │
+│   How did you hear about us?                                │
+│   ┌──────────────────────────────────────────┐              │
+│   │ Select source                          ▼ │              │
+│   ├──────────────────────────────────────────┤              │
+│   │ Telegram                                 │              │
+│   │ YouTube                                  │              │
+│   │ Twitter/X                                │              │
+│   │ Instagram                                │              │
+│   │ Friend/Referral                          │              │
+│   │ Forum                                    │              │
+│   │ Dark Web                                 │              │
+│   │ Other                                    │              │
+│   └──────────────────────────────────────────┘              │
+│                                                             │
+│   ☑ I accept Terms and Conditions                           │
+│   ☑ I accept Privacy Policy                                 │
+│   ☑ I want to receive updates via email                     │
+│                                                             │
+│              [    Create Account    ]                        │
+│                                                             │
+│   Already have an account? Login here                       │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+القائمة المنسدلة للدول (كل الدول):
+text
+
+Afghanistan, Albania, Algeria, Andorra, Angola,
+Antigua & Barbuda, Argentina, Armenia, Australia,
+Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh,
+Barbados, Belarus, Belgium, Belize, Benin, Bhutan,
+Bolivia, Bosnia & Herzegovina, Botswana, Brazil,
+Brunei, Bulgaria, Burkina Faso, Burundi, Cabo Verde,
+Cambodia, Cameroon, Canada, Central African Republic,
+Chad, Chile, China, Colombia, Comoros, Congo (DRC),
+Congo (Republic), Costa Rica, Croatia, Cuba, Cyprus,
+Czech Republic, Denmark, Djibouti, Dominica,
+Dominican Republic, East Timor, Ecuador, Egypt,
+El Salvador, Equatorial Guinea, Eritrea, Estonia,
+Eswatini, Ethiopia, Fiji, Finland, France, Gabon,
+Gambia, Georgia, Germany, Ghana, Greece, Grenada,
+Guatemala, Guinea, Guinea-Bissau, Guyana, Haiti,
+Honduras, Hungary, Iceland, India, Indonesia, Iran,
+Iraq, Ireland, Israel, Italy, Ivory Coast, Jamaica,
+Japan, Jordan, Kazakhstan, Kenya, Kiribati, Kosovo,
+Kuwait, Kyrgyzstan, Laos, Latvia, Lebanon, Lesotho,
+Liberia, Libya, Liechtenstein, Lithuania, Luxembourg,
+Madagascar, Malawi, Malaysia, Maldives, Mali, Malta,
+Marshall Islands, Mauritania, Mauritius, Mexico,
+Micronesia, Moldova, Monaco, Mongolia, Montenegro,
+Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal,
+Netherlands, New Zealand, Nicaragua, Niger, Nigeria,
+North Korea, North Macedonia, Norway, Oman, Pakistan,
+Palau, Palestine, Panama, Papua New Guinea, Paraguay,
+Peru, Philippines, Poland, Portugal, Qatar, Romania,
+Russia, Rwanda, Saint Kitts & Nevis, Saint Lucia,
+Saint Vincent & Grenadines, Samoa, San Marino,
+São Tomé & Príncipe, Saudi Arabia, Senegal, Serbia,
+Seychelles, Sierra Leone, Singapore, Slovakia,
+Slovenia, Solomon Islands, Somalia, South Africa,
+South Korea, South Sudan, Spain, Sri Lanka, Sudan,
+Suriname, Sweden, Switzerland, Syria, Taiwan,
+Tajikistan, Tanzania, Thailand, Togo, Tonga,
+Trinidad & Tobago, Tunisia, Turkey, Turkmenistan,
+Tuvalu, Uganda, Ukraine, United Arab Emirates,
+United Kingdom, United States, Uruguay, Uzbekistan,
+Vanuatu, Vatican City, Venezuela, Vietnam, Yemen,
+Zambia, Zimbabwe
+استجابات التسجيل:
+text
+
+[نجاح]:
+  → "Account created successfully!"
+  → "A verification email has been sent to your email address."
+  → "Please check your inbox and verify your account."
+  → [ Go to Login ]
+
+[بريد مستخدم]:
+  → "This email is already registered."
+  → "Please use a different email or try to login."
+
+[اسم مستخدم مأخوذ]:
+  → "Username already taken. Suggestions:"
+  → "  - CryptoKing_2024"
+  → "  - FlashMaster_99"
+  → "  - ProTrader_X"
+
+[كلمة مرور ضعيفة]:
+  → "Password must contain:"
+  → "  ✅ At least 8 characters"
+  → "  ❌ At least one uppercase letter"
+  → "  ❌ At least one number"
+  → "  ❌ At least one special character"
+📋 PART 6: شاشة تفعيل الترخيص (License Activation)
+text
+
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│              LICENSE ACTIVATION                             │
+│                                                             │
+│   License Key:                                              │
+│   ┌────────┐ ┌────────┐ ┌────────┐ ┌────────┐              │
+│   │ XXXX   │-│ XXXX   │-│ XXXX   │-│ XXXX   │              │
+│   └────────┘ └────────┘ └────────┘ └────────┘              │
+│                                                             │
+│   Hardware ID (Auto-detected):                              │
+│   ┌──────────────────────────────────────────┐              │
+│   │ HW-8A3F-C7B2-4E91-D0A5                  │ [Copy]       │
+│   └──────────────────────────────────────────┘              │
+│                                                             │
+│   MAC Address (Auto-detected):                              │
+│   ┌──────────────────────────────────────────┐              │
+│   │ A4:C3:F0:2B:8E:71                       │              │
+│   └──────────────────────────────────────────┘              │
+│                                                             │
+│   Activation Server:                                        │
+│   ┌──────────────────────────────────────────┐              │
+│   │ Server 1 (US - New York)               ▼ │              │
+│   ├──────────────────────────────────────────┤              │
+│   │ Server 1 (US - New York)                 │              │
+│   │ Server 2 (US - Los Angeles)              │              │
+│   │ Server 3 (UK - London)                   │              │
+│   │ Server 4 (DE - Frankfurt)                │              │
+│   │ Server 5 (NL - Amsterdam)                │              │
+│   │ Server 6 (SG - Singapore)                │              │
+│   │ Server 7 (JP - Tokyo)                    │              │
+│   │ Server 8 (RU - Moscow)                   │              │
+│   │ Server 9 (BR - São Paulo)                │              │
+│   │ Server 10 (AE - Dubai)                   │              │
+│   │ Server 11 (IN - Mumbai)                  │              │
+│   │ Server 12 (AU - Sydney)                  │              │
+│   │ Custom Server...                         │              │
+│   └──────────────────────────────────────────┘              │
+│                                                             │
+│   License Type:                                             │
+│   ┌──────────────────────────────────────────┐              │
+│   │ Select Plan                            ▼ │              │
+│   ├──────────────────────────────────────────┤              │
+│   │ 🆓 Trial (24 Hours)           - FREE     │              │
+│   │ 📅 Daily License              - $29      │              │
+│   │ 📅 3-Day License              - $69      │              │
+│   │ 📅 Weekly License             - $149     │              │
+│   │ 📅 Bi-Weekly License          - $249     │              │
+│   │ 📅 Monthly License            - $499     │              │
+│   │ 📅 Quarterly License          - $999     │              │
+│   │ 📅 Semi-Annual License        - $1,799   │              │
+│   │ 📅 Annual License             - $2,999   │              │
+│   │ 💎 Lifetime License           - $9,999   │              │
+│   │ 🏢 Enterprise License         - $24,999  │              │
+│   │ 👑 Ultimate Unlimited         - $49,999  │              │
+│   └──────────────────────────────────────────┘              │
+│                                                             │
+│   License Status:                                           │
+│   ┌──────────────────────────────────────────┐              │
+│   │ ⏳ Not Activated                         │              │
+│   └──────────────────────────────────────────┘              │
+│                                                             │
+│   [  Activate  ]  [  Buy License  ]  [  Request Trial  ]   │
+│                                                             │
+│   Need a license? Contact us:                               │
+│   📱 Telegram: @CryptoFlashAdmin                            │
+│   📱 WhatsApp: +1 (XXX) XXX-XXXX                            │
+│   📧 Email: license@cryptoflash.io                          │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+استجابات التفعيل:
+text
+
+[نجاح]:
+  → "Connecting to activation server..."
+  → "Validating license key..."
+  → "Verifying hardware ID..."
+  → "License activated successfully! ✅"
+  → "Plan: Monthly | Expires: 07/15/2025"
+  → "Transactions remaining: Unlimited"
+  → [ Continue to Dashboard ]
+
+[مفتاح غير صالح]:
+  → "Invalid license key. Please check and try again."
+  → "If you purchased a key, contact support."
+
+[مفتاح مستخدم]:
+  → "This license key is already activated on another device."
+  → "HWID Mismatch: Expected HW-XXXX, Got HW-YYYY"
+  → "Contact support for license transfer."
+
+[منتهي]:
+  → "This license has expired on 06/01/2025."
+  → "Please renew to continue."
+  → [ Renew ] [ Buy New ]
+
+[خطأ في الخادم]:
+  → "Unable to reach activation server."
+  → "Please check your internet connection."
+  → "Try a different server from the dropdown."
+  → [ Retry ] [ Offline Activation ]
+📋 PART 7: الشاشة الرئيسية الكاملة (Main Dashboard)
+text
+
+┌─────────────────────────────────────────────────────────────────────────────────────┐
+│ File  Edit  View  Tools  Networks  Wallets  Platforms  Tokens  Help  Assistance     │
+├────────┬────────────────────────────────────────────────────────────────────────────┤
+│        │                                                                            │
+│ 🏠 Home│  ┌─ SENDER WALLET ──────────────────────┐ ┌─ RECEIVER INFO ─────────────┐ │
+│        │  │                                       │ │                             │ │
+│ 💸 Send│  │  Wallet: [Trust Wallet           ▼]  │ │ Address:                    │ │
+│        │  │                                       │ │ ┌──────────────────────┐    │ │
+│ 📦 Batch│ │  Network: [TRON (TRC20)          ▼]  │ │ │                      │    │ │
+│        │  │                                       │ │ └──────────────────────┘    │ │
+│ 📊 Hist│  │  Currency: [USDT (Tether)        ▼]  │ │                             │ │
+│        │  │                                       │ │ Amount:                     │ │
+│ 👛 Wall│  │  Address:                             │ │ ┌──────────────────────┐    │ │
+│        │  │  ┌───────────────────────────────┐    │ │ │                      │    │ │
+│ 🔧 Tool│  │  │ TXxxxxxxxxxxxxxxxxxxxxxxxxxx │    │ │ └──────────────────────┘    │ │
+│        │  │  └───────────────────────────────┘    │ │                             │ │
+│ 📈 Anal│  │                                       │ │ [Paste] [QR] [Validate]     │ │
+│        │  │  Connected ✅  Balance: $500,000,000  │ │ [Max] [Half] [25%]          │ │
+│ ⚙️ Sett│  │                                       │ │                             │ │
+│        │  └───────────────────────────────────────┘ └─────────────────────────────┘ │
+│ 💎 Upgr│                                                                            │
+│        │  ┌─ TRANSACTION SETTINGS ─────────────────────────────────────────────────┐│
+│ 🎓 Tuto│  │                                                                       ││
+│        │  │  Gas Fee: [Auto                 ▼]    Priority: [Standard         ▼]  ││
+│ 💬 Supp│  │                                                                       ││
+│        │  │  ☑ Custom Delay    Min: [___] sec    Max: [___] sec    Days: [___]    ││
+│ 🚪 Logo│  │                                                                       ││
+│        │  │  Proxy: ⚪ None  ⚪ Auto  ⚪ Manual    Type: [SOCKS5            ▼]    ││
+│        │  │                                                                       ││
+│        │  │  Token: ⚪ Transferable  ⚪ Non-Transferable   ☑ Split   ☑ Swap       ││
+│        │  │                                                                       ││
+│        │  │  ☑ 100% Confirmed    ☑ Anti-Detection    ☑ Stealth Mode              ││
+│        │  │                                                                       ││
+│        │  └───────────────────────────────────────────────────────────────────────┘││
+│        │                                                                            │
+│        │  ┌─ ADDRESS INFO ────────────┐ ┌─ SYSTEM INFO ──────────────────────────┐ │
+│        │  │ Balance: $500,000,000     │ │ Date: 06/15/2025 - 14:32:45           │ │
+│        │  │ TX Count: 1,247           │ │ RAM: 16 GB                            │ │
+│        │  │ First Seen: 01/15/2020    │ │ CPU: Intel i7-12700K                  │ │
+│        │  │ Status: Active ✅         │ │ OS: Windows 11 Pro                    │ │
+│        │  └──────────────────────────┘ │ IP: 192.168.1.XXX                     │ │
+│        │                                │ Node: Connected ✅ (45ms)             │ │
+│        │                                │ Block: #58,432,198                    │ │
+│        │                                └────────────────────────────────────────┘ │
+│        │                                                                            │
+│        │       [ Create Transaction ]  [ Simulate ]  [ Cancel ]  [ Reset ]         │
+│        │                                                                            │
+│        │  ┌─ CONSOLE OUTPUT ───────────────────────────────────────────────────────┐│
+│        │  │ > Ready. Waiting for transaction...                                    ││
+│        │  │ > _                                                                    ││
+│        │  │                                                                        ││
+│        │  │                                                          0%            ││
+│        │  │                                                     Loading...         ││
+│        │  │ ┌──────────────────────────────────────────────────────────┐            ││
+│        │  │ │░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░│            ││
+│        │  │ └──────────────────────────────────────────────────────────┘            ││
+│        │  └────────────────────────────────────────────────────────────────────────┘│
+├────────┴────────────────────────────────────────────────────────────────────────────┤
+│ 🟢 Connected │ Network: TRON │ Gas: 420 SUN │ Block: #58,432,198 │ v8.2 │ VIP    │
+└─────────────────────────────────────────────────────────────────────────────────────┘
+📋 PART 8: كل القوائم المنسدلة بالتفصيل الكامل
+🔽 [8.1] قائمة File (كاملة مع اختصارات)
+text
+
+┌──────────────────────────────────────────┐
+│ 📄 New Transaction              Ctrl+N   │
+│ 📄 New Batch Transaction        Ctrl+B   │
+│ ─────────────────────────────────────── │
+│ 📂 Open Session                 Ctrl+O   │
+│ 📂 Open Recent                  →        │
+│    ├── session_2025-06-14.cfs            │
+│    ├── session_2025-06-13.cfs            │
+│    ├── session_2025-06-12.cfs            │
+│    ├── session_2025-06-11.cfs            │
+│    └── Clear Recent                      │
+│ ─────────────────────────────────────── │
+│ 💾 Save Session                 Ctrl+S   │
+│ 💾 Save As...                Ctrl+Sh+S   │
+│ 💾 Auto-Save Settings           →        │
+│    ├── ☑ Enable Auto-Save                │
+│    ├── Interval: [5 min ▼]               │
+│    └── Location: [Browse...]             │
+│ ─────────────────────────────────────── │
+│ 📥 Import                       →        │
+│    ├── Import Wallet (.dat)              │
+│    ├── Import Keystore (.json)           │
+│    ├── Import Private Key (.txt)         │
+│    ├── Import Seed Phrase                │
+│    ├── Import CSV (addresses)            │
+│    ├── Import Excel (addresses)          │
+│    ├── Import from Trust Wallet Backup   │
+│    ├── Import from MetaMask Backup       │
+│    ├── Import from Exodus Backup         │
+│    ├── Import from Electrum Backup       │
+│    ├── Import from Ledger Backup         │
+│    └── Import from Coinbase Backup       │
+│ 📤 Export                        →        │
+│    ├── Export Transaction IDs (.txt)     │
+│    ├── Export Addresses (.csv)           │
+│    ├── Export Session (.cfs)             │
+│    ├── Export as PDF Receipt             │
+│    ├── Export as Excel Report            │
+│    ├── Export Console Logs (.log)        │
+│    ├── Export Wallet Backup              │
+│    └── Export All Data (.zip)            │
+│ ─────────────────────────────────────── │
+│ 🖨️ Print                        →        │
+│    ├── Print Receipt                     │
+│    ├── Print Transaction Log             │
+│    └── Print to PDF                      │
+│ ─────────────────────────────────────── │
+│ 🔄 Restart Application          Ctrl+R   │
+│ ❌ Exit                          Alt+F4  │
+└──────────────────────────────────────────┘
+🔽 [8.2] قائمة Edit
+text
+
+┌──────────────────────────────────────────┐
+│ ↩️ Undo                         Ctrl+Z   │
+│ ↪️ Redo                         Ctrl+Y   │
+│ ─────────────────────────────────────── │
+│ ✂️ Cut                          Ctrl+X   │
+│ 📋 Copy                         Ctrl+C   │
+│ 📋 Copy Special                  →        │
+│    ├── Copy TXID                         │
+│    ├── Copy Sender Address               │
+│    ├── Copy Receiver Address             │
+│    ├── Copy Amount                       │
+│    ├── Copy Private Key                  │
+│    ├── Copy Seed Phrase                  │
+│    └── Copy Full Transaction Data        │
+│ 📌 Paste                        Ctrl+V   │
+│ 📌 Paste Special                 →        │
+│    ├── Paste as Address                  │
+│    ├── Paste as Amount                   │
+│    └── Paste from QR Code               │
+│ ─────────────────────────────────────── │
+│ 🔍 Find                         Ctrl+F   │
+│ 🔄 Replace                      Ctrl+H   │
+│ 🔲 Select All                   Ctrl+A   │
+│ ─────────────────────────────────────── │
+│ ⚙️ Preferences                  Ctrl+,   │
+└──────────────────────────────────────────┘
+🔽 [8.3] قائمة View
+text
+
+┌──────────────────────────────────────────┐
+│ 🎨 Themes                        →       │
+│    ├── ⚪ Dark Hacker (Default)           │
+│    ├── ⚪ Matrix Green                    │
+│    ├── ⚪ Cyberpunk Neon                  │
+│    ├── ⚪ Professional Blue               │
+│    ├── ⚪ Dark Modern                     │
+│    ├── ⚪ Light Clean                     │
+│    ├── ⚪ Midnight Purple                 │
+│    ├── ⚪ Blood Red                       │
+│    ├── ⚪ Ocean Blue                      │
+│    ├── ⚪ Forest Green                    │
+│    ├── ⚪ Sunset Orange                   │
+│    ├── ⚪ Arctic White                    │
+│    ├── ⚪ Gold Premium                    │
+│    └── ⚪ Custom Theme...                 │
+│ ─────────────────────────────────────── │
+│ 📐 Layout                        →       │
+│    ├── ⚪ Default                         │
+│    ├── ⚪ Compact                         │
+│    ├── ⚪ Expanded                        │
+│    ├── ⚪ Wide Screen                     │
+│    ├── ⚪ Dual Monitor                    │
+│    ├── ⚪ Minimal                         │
+│    └── ⚪ Custom Layout...                │
+│ ─────────────────────────────────────── │
+│ 👁️ Show/Hide Panels              →       │
+│    ├── ☑ Top Menu Bar                    │
+│    ├── ☑ Sidebar                         │
+│    ├── ☑ Toolbar                         │
+│    ├── ☑ Status Bar                      │
+│    ├── ☑ Console Log                     │
+│    ├── ☑ Network Panel                   │
+│    ├── ☑ Balance Panel                   │
+│    ├── ☑ Address Info Panel              │
+│    ├── ☑ System Info Panel               │
+│    ├── ☑ Progress Bar                    │
+│    ├── ☑ Quick Actions                   │
+│    └── ☑ Notifications Panel             │
+│ ─────────────────────────────────────── │
+│ 🔍 Zoom In                      Ctrl++   │
+│ 🔍 Zoom Out                     Ctrl+-   │
+│ 🔍 Reset Zoom                   Ctrl+0   │
+│ ─────────────────────────────────────── │
+│ 📺 Full Screen                   F11     │
+│ 📌 Always on Top                         │
+│ 🔔 Show Notifications                    │
+│ 📊 Show Statistics Bar                   │
+└──────────────────────────────────────────┘
+🔽 [8.4] قائمة Tools (كاملة)
+text
+
+┌──────────────────────────────────────────┐
+│ 🔧 Wallet Tools                  →       │
+│    ├── Address Generator                 │
+│    ├── Private Key Generator             │
+│    ├── Seed Phrase Generator             │
+│    │   ├── 12 Words                      │
+│    │   ├── 15 Words                      │
+│    │   ├── 18 Words                      │
+│    │   └── 24 Words                      │
+│    ├── Vanity Address Miner              │
+│    ├── Paper Wallet Generator            │
+│    ├── Brain Wallet Generator            │
+│    ├── HD Wallet Derivation              │
+│    ├── Multi-Sig Wallet Creator          │
+│    └── Watch-Only Wallet                 │
+│ ─────────────────────────────────────── │
+│ 🔧 Conversion Tools              →       │
+│    ├── Private Key → Address             │
+│    ├── Mnemonic → Private Key            │
+│    ├── WIF → Hex                         │
+│    ├── Hex → WIF                         │
+│    ├── Base58 → Hex                      │
+│    ├── Hex → Base58                      │
+│    ├── Bech32 Encoder/Decoder            │
+│    ├── Base64 Encoder/Decoder            │
+│    └── Address Format Converter          │
+│ ─────────────────────────────────────── │
+│ 🔧 Hash Tools                    →       │
+│    ├── SHA-256 Calculator                │
+│    ├── SHA-512 Calculator                │
+│    ├── SHA3-256 Calculator               │
+│    ├── MD5 Calculator                    │
+│    ├── RIPEMD-160 Calculator             │
+│    ├── Keccak-256 Calculator             │
+│    ├── HMAC Calculator                   │
+│    └── Double SHA-256                    │
+│ ─────────────────────────────────────── │
+│ 🔧 QR Code Tools                 →       │
+│    ├── QR Code Generator                 │
+│    ├── QR Code Scanner (Camera)          │
+│    ├── QR Code Scanner (File)            │
+│    ├── QR Code Scanner (Screen)          │
+│    └── Batch QR Generator                │
+│ ─────────────────────────────────────── │
+│ 🔧 Blockchain Tools              →       │
+│    ├── Balance Checker                   │
+│    ├── Transaction Validator             │
+│    ├── TXID Generator                    │
+│    ├── Block Explorer                    │
+│    ├── Gas Fee Calculator                │
+│    ├── Nonce Checker                     │
+│    ├── Contract Reader                   │
+│    ├── Contract Deployer                 │
+│    ├── Token Creator                     │
+│    ├── Token Approver                    │
+│    ├── Token Revoker                     │
+│    ├── Mempool Viewer                    │
+│    ├── Node Health Checker               │
+│    └── Network Status Monitor            │
+│ ─────────────────────────────────────── │
+│ 🔧 Signature Tools               →       │
+│    ├── Sign Message                      │
+│    ├── Verify Signature                  │
+│    ├── Multi-Sig Signer                  │
+│    └── Raw TX Signer                     │
+│ ─────────────────────────────────────── │
+│ 🔧 Currency Tools                →       │
+│    ├── Crypto → Fiat Converter           │
+│    ├── Fiat → Crypto Converter           │
+│    ├── Unit Converter                    │
+│    │   ├── Satoshi ↔ BTC                 │
+│    │   ├── Wei ↔ ETH                     │
+│    │   ├── Gwei ↔ ETH                    │
+│    │   ├── SUN ↔ TRX                     │
+│    │   └── Lamport ↔ SOL                 │
+│    └── Market Price Checker              │
+│ ─────────────────────────────────────── │
+│ 🔧 Security Tools                →       │
+│    ├── Password Generator                │
+│    ├── Encryption Tool (AES-256)         │
+│    ├── Decryption Tool                   │
+│    ├── File Shredder                     │
+│    ├── Secure Delete                     │
+│    └── IP/DNS Leak Test                  │
+│ ─────────────────────────────────────── │
+│ 🔧 Network Tools                 →       │
+│    ├── Ping Tool                         │
+│    ├── Traceroute                        │
+│    ├── DNS Lookup                        │
+│    ├── Port Scanner                      │
+│    ├── Proxy Checker                     │
+│    ├── TOR Status                        │
+│    ├── VPN Status                        │
+│    └── Speed Test                        │
+│ ─────────────────────────────────────── │
+│ 🔧 Developer Tools               →       │
+│    ├── Raw Transaction Builder           │
+│    ├── ABI Encoder/Decoder               │
+│    ├── Solidity Compiler                 │
+│    ├── JSON-RPC Console                  │
+│    ├── Web3 Console                      │
+│    └── Script Editor                     │
+└──────────────────────────────────────────┘
+🔽 [8.5] قائمة Networks (كل الشبكات بالتفصيل الكامل)
+text
+
+┌──────────────────────────────────────────────────────┐
+│ ₿ Bitcoin Networks                         →         │
+│    ├── Bitcoin (BTC) Mainnet                         │
+│    │   ├── Legacy (P2PKH) - starts with 1            │
+│    │   ├── SegWit (P2SH) - starts with 3             │
+│    │   ├── Native SegWit (Bech32) - starts with bc1q  │
+│    │   └── Taproot (P2TR) - starts with bc1p          │
+│    ├── Bitcoin Testnet                               │
+│    ├── Bitcoin Signet                                │
+│    ├── Bitcoin Regtest                               │
+│    ├── Bitcoin Cash (BCH)                            │
+│    │   ├── Legacy Format                             │
+│    │   └── CashAddr Format                           │
+│    ├── Bitcoin SV (BSV)                              │
+│    ├── Bitcoin Gold (BTG)                            │
+│    ├── Bitcoin Diamond (BCD)                         │
+│    ├── Bitcoin Private (BTCP)                        │
+│    └── Bitcoin ABC                                   │
+│ ─────────────────────────────────────────────────── │
+│ ⟠ Ethereum & EVM Compatible Chains          →       │
+│    ├── Ethereum (ETH) Mainnet                        │
+│    │   Chain ID: 1                                   │
+│    │   RPC: https://mainnet.infura.io                │
+│    ├── Ethereum Goerli Testnet                       │
+│    │   Chain ID: 5                                   │
+│    ├── Ethereum Sepolia Testnet                      │
+│    │   Chain ID: 11155111                            │
+│    ├── Ethereum Holesky Testnet                      │
+│    │   Chain ID: 17000                               │
+│    ├── Ethereum Classic (ETC)                        │
+│    │   Chain ID: 61                                  │
+│    ├── Ethereum Classic Mordor Testnet               │
+│    │   Chain ID: 63                                  │
+│    ├── ─────────────────────────────────────        │
+│    ├── Binance Smart Chain (BSC/BEP20)               │
+│    │   Chain ID: 56                                  │
+│    │   RPC: https://bsc-dataseed.binance.org         │
+│    ├── BSC Testnet                                   │
+│    │   Chain ID: 97                                  │
+│    ├── opBNB                                         │
+│    │   Chain ID: 204                                 │
+│    ├── ─────────────────────────────────────        │
+│    ├── Polygon (MATIC) Mainnet                       │
+│    │   Chain ID: 137                                 │
+│    ├── Polygon Mumbai Testnet                        │
+│    │   Chain ID: 80001                               │
+│    ├── Polygon zkEVM                                 │
+│    │   Chain ID: 1101                                │
+│    ├── ─────────────────────────────────────        │
+│    ├── Avalanche (AVAX) C-Chain                      │
+│    │   Chain ID: 43114                               │
+│    ├── Avalanche Fuji Testnet                        │
+│    │   Chain ID: 43113                               │
+│    ├── Avalanche P-Chain                             │
+│    ├── Avalanche X-Chain                             │
+│    ├── ─────────────────────────────────────        │
+│    ├── Fantom (FTM) Opera                            │
+│    │   Chain ID: 250                                 │
+│    ├── Fantom Testnet                                │
+│    │   Chain ID: 4002                                │
+│    ├── ─────────────────────────────────────        │
+│    ├── Arbitrum One                                  │
+│    │   Chain ID: 42161                               │
+│    ├── Arbitrum Nova                                 │
+│    │   Chain ID: 42170                               │
+│    ├── Arbitrum Goerli Testnet                       │
+│    │   Chain ID: 421613                              │
+│    ├── Arbitrum Sepolia Testnet                      │
+│    │   Chain ID: 421614                              │
+│    ├── ─────────────────────────────────────        │
+│    ├── Optimism (OP)                                 │
+│    │   Chain ID: 10                                  │
+│    ├── Optimism Goerli Testnet                       │
+│    │   Chain ID: 420                                 │
+│    ├── ─────────────────────────────────────        │
+│    ├── Base (Coinbase L2)                            │
+│    │   Chain ID: 8453                                │
+│    ├── Base Goerli Testnet                           │
+│    │   Chain ID: 84531                               │
+│    ├── Base Sepolia Testnet                          │
+│    │   Chain ID: 84532                               │
+│    ├── ─────────────────────────────────────        │
+│    ├── zkSync Era                                    │
+│    │   Chain ID: 324                                 │
+│    ├── zkSync Era Testnet                            │
+│    │   Chain ID: 280                                 │
+│    ├── ─────────────────────────────────────        │
+│    ├── Linea                                         │
+│    │   Chain ID: 59144                               │
+│    ├── Linea Testnet                                 │
+│    │   Chain ID: 59140                               │
+│    ├── ─────────────────────────────────────        │
+│    ├── Scroll                                        │
+│    │   Chain ID: 534352                              │
+│    ├── Scroll Sepolia Testnet                        │
+│    │   Chain ID: 534351                              │
+│    ├── ─────────────────────────────────────        │
+│    ├── Mantle                                        │
+│    │   Chain ID: 5000                                │
+│    ├── Mantle Testnet                                │
+│    │   Chain ID: 5001                                │
+│    ├── ─────────────────────────────────────        │
+│    ├── Blast                                         │
+│    │   Chain ID: 81457                               │
+│    ├── Blast Sepolia Testnet                         │
+│    │   Chain ID: 168587773                           │
+│    ├── ─────────────────────────────────────        │
+│    ├── Cronos (CRO)                                  │
+│    │   Chain ID: 25                                  │
+│    ├── Cronos Testnet                                │
+│    │   Chain ID: 338                                 │
+│    ├── ─────────────────────────────────────        │
+│    ├── Gnosis Chain (xDAI)                           │
+│    │   Chain ID: 100                                 │
+│    ├── ─────────────────────────────────────        │
+│    ├── Celo                                          │
+│    │   Chain ID: 42220                               │
+│    ├── Celo Alfajores Testnet                        │
+│    │   Chain ID: 44787                               │
+│    ├── ─────────────────────────────────────        │
+│    ├── Moonbeam                                      │
+│    │   Chain ID: 1284                                │
+│    ├── Moonriver                                     │
+│    │   Chain ID: 1285                                │
+│    ├── Moonbase Alpha Testnet                        │
+│    │   Chain ID: 1287                                │
+│    ├── ─────────────────────────────────────        │
+│    ├── Harmony (ONE) Shard 0                         │
+│    │   Chain ID: 1666600000                          │
+│    ├── ─────────────────────────────────────        │
+│    ├── Klaytn                                        │
+│    │   Chain ID: 8217                                │
+│    ├── Klaytn Baobab Testnet                         │
+│    │   Chain ID: 1001                                │
+│    ├── ─────────────────────────────────────        │
+│    ├── Aurora                                        │
+│    │   Chain ID: 1313161554                          │
+│    ├── Aurora Testnet                                │
+│    │   Chain ID: 1313161555                          │
+│    ├── ─────────────────────────────────────        │
+│    ├── Boba Network                                  │
+│    │   Chain ID: 288                                 │
+│    ├── ─────────────────────────────────────        │
+│    ├── Metis Andromeda                               │
+│    │   Chain ID: 1088                                │
+│    ├── ─────────────────────────────────────        │
+│    ├── OKX Chain (OKC/OKExChain)                     │
+│    │   Chain ID: 66                                  │
+│    ├── ─────────────────────────────────────        │
+│    ├── KCC (KuCoin Community Chain)                  │
+│    │   Chain ID: 321                                 │
+│    ├── ─────────────────────────────────────        │
+│    ├── Heco (Huobi Eco Chain)                        │
+│    │   Chain ID: 128                                 │
+│    ├── ─────────────────────────────────────        │
+│    ├── IoTeX                                         │
+│    │   Chain ID: 4689                                │
+│    ├── ─────────────────────────────────────        │
+│    ├── Theta                                         │
+│    │   Chain ID: 361                                 │
+│    ├── ─────────────────────────────────────        │
+│    ├── Evmos                                         │
+│    │   Chain ID: 9001                                │
+│    ├── ─────────────────────────────────────        │
+│    ├── Kava EVM                                      │
+│    │   Chain ID: 2222                                │
+│    ├── ─────────────────────────────────────        │
+│    ├── Filecoin EVM (FEVM)                           │
+│    │   Chain ID: 314                                 │
+│    ├── ─────────────────────────────────────        │
+│    ├── PulseChain                                    │
+│    │   Chain ID: 369                                 │
+│    ├── ─────────────────────────────────────        │
+│    ├── Flare                                         │
+│    │   Chain ID: 14                                  │
+│    ├── ─────────────────────────────────────        │
+│    ├── Songbird                                      │
+│    │   Chain ID: 19                                  │
+│    ├── ─────────────────────────────────────        │
+│    ├── Telos EVM       
